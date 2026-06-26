@@ -1,0 +1,9 @@
+# Keep shell scripts LF so they run on Linux/Raspberry Pi regardless of OS
+*.sh text eol=lf
+# Treat media as binary (no end-of-line conversion)
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.mp4 binary
+*.ico binary

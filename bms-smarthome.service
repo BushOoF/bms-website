@@ -1,0 +1,25 @@
+# systemd unit for auto-starting the BMS site on a Raspberry Pi.
+#
+# 1. Edit User= and the paths below if your install location differs.
+# 2. sudo cp bms-smarthome.service /etc/systemd/system/
+# 3. sudo systemctl daemon-reload
+# 4. sudo systemctl enable --now bms-smarthome
+#
+# Logs:  journalctl -u bms-smarthome -f
+
+[Unit]
+Description=BMS Smart Home website + lead capture
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=pi
+WorkingDirectory=/home/pi/bms-website
+# Config is read from the .env file in WorkingDirectory (PORT, SHEETS_WEBHOOK_URL).
+ExecStart=/home/pi/bms-website/.venv/bin/python /home/pi/bms-website/server.py
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

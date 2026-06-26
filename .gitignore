@@ -1,0 +1,25 @@
+# Local-only — recreated by start.sh / start.bat, do not deploy:
+.venv/
+__pycache__/
+*.pyc
+
+# Local config (copy from .env.example):
+.env
+
+# Captured leads (customer contacts) — never commit / never deploy publicly:
+leads.csv
+
+# Tooling / OS / local-only
+.claude/
+.tmp_frames/
+*.log
+.DS_Store
+Thumbs.db
+
+# images/: commit only what the live site uses; skip the raw design exports
+images/*
+!images/logo.png
+!images/hero-bg.png
+!images/hero-bg.jpg
+!images/hero-bg.webp
+!images/hero-smart.svg

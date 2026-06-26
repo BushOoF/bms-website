@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="BMS Smart Home — умный дом. Управляйте домом голосом и в приложении." />
+  <title>BMS Smart Home — Умный дом</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#hero" class="logo" aria-label="BMS Smart Home — на главную">
+        <img src="images/Логотип с надписью без фона.png" alt="BMS Smart Home Logo" class="logo__img" />
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Главная навигация">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#about">О Нас</a></li>
+          <li><a class="nav__link" href="#products">Продукты</a></li>
+          <li><a class="nav__link" href="#prices">Цены</a></li>
+          <li><a class="nav__link" href="#contact">Контакты</a></li>
+        </ul>
+      </nav>
+
+      <a class="header__phone" href="tel:+998505777757" aria-label="Позвонить">
+        <span class="header__phone-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+        </span>
+        <span class="header__phone-text">+998 50 577 77 57</span>
+      </a>
+
+      <button class="hamburger" id="hamburger" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileMenu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <!-- Mobile overlay menu -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <nav aria-label="Мобильная навигация">
+        <ul class="mobile-menu__list">
+          <li><a href="#about" class="mobile-menu__link">О Нас</a></li>
+          <li><a href="#products" class="mobile-menu__link">Продукты</a></li>
+          <li><a href="#prices" class="mobile-menu__link">Цены</a></li>
+          <li><a href="#contact" class="mobile-menu__link">Контакты</a></li>
+          <li><a href="tel:+998505777757" class="mobile-menu__link mobile-menu__link--phone">+998 50 577 77 57</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="snap-container">
+      <!-- ============ HERO ============ -->
+      <section class="hero snap-section" id="hero">
+        <div class="hero__bg" aria-hidden="true">
+          <img src="images/фон сайт основной.png" alt="" />
+          <div class="hero__overlay"></div>
+        </div>
+
+        <div class="container hero__inner">
+          <div class="hero__text reveal">
+            <h1 class="hero__title">
+              Умный дом
+            </h1>
+            <p class="hero__subtitle">
+              Управляйте в приложении или голосом.<br />
+              Создавайте автоматические сценарии<br />
+              для собственного комфорта.
+            </p>
+            <a href="#contact" class="btn btn--pill" data-scroll>Записаться на консультацию</a>
+          </div>
+
+          <div class="hero__visual reveal">
+            <img class="hero__phone" src="images/Mug.png" alt="Умный дом устройства" />
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ PRODUCTS ============ -->
+      <section class="products snap-section" id="products">
+        <div class="container products__inner">
+          <h2 class="section-title reveal">Продукты Умного Дома</h2>
+          <p class="section-subtitle reveal">
+            Ваш дом — ваше будущее: инновации, созданные<br />
+            для комфорта!
+          </p>
+
+          <div class="prod-grid">
+            <article class="prod-card reveal">
+              <div class="prod-card__icon">
+                <img src="images/pngwing.com-2продукты текст.png" alt="" loading="lazy" />
+              </div>
+              <div class="prod-card__caption">
+                <h3 class="prod-card__title">Выключатели</h3>
+                <p class="prod-card__sub">Управляйте светом</p>
+              </div>
+            </article>
+
+            <article class="prod-card reveal">
+              <div class="prod-card__icon">
+                <img src="images/Слой 1.png" alt="" loading="lazy" />
+              </div>
+              <div class="prod-card__caption">
+                <h3 class="prod-card__title">Датчики</h3>
+                <p class="prod-card__sub">Контролируйте дом</p>
+              </div>
+            </article>
+
+            <article class="prod-card reveal">
+              <div class="prod-card__icon">
+                <img src="images/Слой 2.png" alt="" loading="lazy" />
+              </div>
+              <div class="prod-card__caption">
+                <h3 class="prod-card__title">Безопасность</h3>
+                <p class="prod-card__sub">Видеонаблюдение</p>
+              </div>
+            </article>
+
+            <article class="prod-card reveal">
+              <div class="prod-card__icon">
+                <img src="images/Слой 3.png" alt="" loading="lazy" />
+              </div>
+              <div class="prod-card__caption">
+                <h3 class="prod-card__title">Техника</h3>
+                <p class="prod-card__sub">Умные девайсы</p>
+              </div>
+            </article>
+
+            <article class="prod-card reveal">
+              <div class="prod-card__icon">
+                <img src="images/Слой 4продукты текст.png" alt="" loading="lazy" />
+              </div>
+              <div class="prod-card__caption">
+                <h3 class="prod-card__title">Свет</h3>
+                <p class="prod-card__sub">Лампочки</p>
+              </div>
+            </article>
+
+            <article class="prod-card reveal">
+              <div class="prod-card__icon">
+                <img src="images/Слой 5продукты текст.png" alt="" loading="lazy" />
+              </div>
+              <div class="prod-card__caption">
+                <h3 class="prod-card__title">Прочее</h3>
+                <p class="prod-card__sub">Умные устройства</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ FAQ ============ -->
+      <section class="faq snap-section" id="prices">
+        <div class="container faq__inner">
+          <h2 class="section-title section-title--dark reveal">
+            Самые важные вопросы и<br />ответы на них
+          </h2>
+
+          <div class="faq__list reveal" id="faqList">
+            <div class="faq__item">
+              <button class="faq__q" aria-expanded="false">
+                <span>Сколько стоит установка системы умного дома?</span>
+                <span class="faq__icon" aria-hidden="true"></span>
+              </button>
+              <div class="faq__a">
+                <p>Стоимость установки рассчитывается индивидуально и зависит от площади помещения, количества устройств и выбранных сценариев. Оставьте заявку — наши специалисты бесплатно составят план и рассчитают точную стоимость.</p>
+              </div>
+            </div>
+
+            <div class="faq__item">
+              <button class="faq__q" aria-expanded="false">
+                <span>Могу ли я использовать свои устройства для интеграции в систему умного дома?</span>
+                <span class="faq__icon" aria-hidden="true"></span>
+              </button>
+              <div class="faq__a">
+                <p>Да, наша система совместима с большинством популярных устройств. Мы поддерживаем интеграцию с Yandex Алиса, Apple Home и многими другими экосистемами.</p>
+              </div>
+            </div>
+
+            <div class="faq__item">
+              <button class="faq__q" aria-expanded="false">
+                <span>Как долго длится установка системы умного дома?</span>
+                <span class="faq__icon" aria-hidden="true"></span>
+              </button>
+              <div class="faq__a">
+                <p>В среднем установка занимает от 1 до 3 дней в зависимости от объёма работ. Мы работаем без пыли и грязи, не требуется ремонт и штробление стен.</p>
+              </div>
+            </div>
+
+            <div class="faq__item">
+              <button class="faq__q" aria-expanded="false">
+                <span>Какие преимущества предоставляет система умного дома?</span>
+                <span class="faq__icon" aria-hidden="true"></span>
+              </button>
+              <div class="faq__a">
+                <p>Удобство, безопасность и экономия. Управление светом, климатом и техникой со смартфона, автоматизация повседневных сценариев, до 10 раз больше экономии электричества и круглосуточный контроль над домом.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ CTA / CONTACT ============ -->
+      <section class="cta snap-section" id="contact">
+        <div class="container cta__inner">
+          <h2 class="section-title section-title--light reveal">Рассчитайте стоимость установки</h2>
+          <p class="section-subtitle section-subtitle--light reveal">
+            Наши специалисты свяжутся с вами, составят план и<br />
+            рассчитают стоимость!
+          </p>
+
+          <div class="cta__action reveal">
+            <img src="images/arrow.png" alt="" class="cta__arrow" loading="lazy" onerror="this.style.display='none'" />
+            <button class="btn btn--pill btn--lg" id="openModalBtn" type="button">Оставить заявку</button>
+          </div>
+
+          <p class="cta__or reveal">или</p>
+          <p class="cta__hint reveal">Свяжитесь с нами!</p>
+          <a class="cta__phone reveal" href="tel:+998505777757">+998 50 577 77 57</a>
+          <a class="cta__social reveal" href="#" target="_blank" rel="noopener">@bmssmarthome</a>
+        </div>
+      </section>
+
+      <!-- ============ FOOTER ============ -->
+      <footer class="footer snap-section" style="min-height: auto; scroll-snap-align: end;">
+        <div class="container">
+          <p>© 2025 BMS Smart Home. Все права защищены.</p>
+        </div>
+      </footer>
+    </div>
+  </main>
+
+  <!-- ============ MODAL ============ -->
+  <div class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__dialog" role="document">
+      <button class="modal__close" type="button" aria-label="Закрыть" data-close>&times;</button>
+      <h3 class="modal__title" id="modalTitle">Оставить заявку</h3>
+      <p class="modal__sub">Оставьте свои данные — мы свяжемся с вами в ближайшее время.</p>
+
+      <form class="form" id="leadForm" novalidate>
+        <label class="form__field">
+          <span class="form__label">Ваше имя</span>
+          <input type="text" name="name" class="form__input" placeholder="Иван" required minlength="2" />
+        </label>
+
+        <label class="form__field">
+          <span class="form__label">Телефон</span>
+          <input type="tel" name="phone" id="phoneInput" class="form__input" placeholder="+998 ## ### ## ##" required />
+        </label>
+
+        <button type="submit" class="btn btn--pill btn--block">Отправить</button>
+
+        <p class="form__success" id="formSuccess" hidden>
+          Спасибо! Мы свяжемся с вами в ближайшее время.
+        </p>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

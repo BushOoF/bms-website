@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 480" width="440" height="480" fill="none" role="img" aria-label="BMS smart home app and connected devices">
+  <g stroke="#5BE7E1" stroke-width="2" opacity="0.5" stroke-linecap="round">
+    <line x1="220" y1="240" x2="60" y2="100"/>
+    <line x1="220" y1="240" x2="380" y2="100"/>
+    <line x1="220" y1="240" x2="60" y2="380"/>
+    <line x1="220" y1="240" x2="380" y2="380"/>
+  </g>
+  <g fill="#5BE7E1" opacity="0.10">
+    <circle cx="60" cy="100" r="40"/>
+    <circle cx="380" cy="100" r="40"/>
+    <circle cx="60" cy="380" r="40"/>
+    <circle cx="380" cy="380" r="40"/>
+  </g>
+
+  <rect x="145" y="86" width="150" height="308" rx="28" fill="#0E1A3C" stroke="#34508c" stroke-width="2"/>
+  <rect x="196" y="96" width="48" height="7" rx="3.5" fill="#34508c"/>
+  <rect x="156" y="110" width="128" height="272" rx="18" fill="#0a1530"/>
+
+  <rect x="166" y="122" width="36" height="6" rx="3" fill="#2c4a86"/>
+  <circle cx="272" cy="125" r="3" fill="#5BE7E1"/>
+
+  <rect x="166" y="136" width="108" height="58" rx="10" fill="#14264F"/>
+  <rect x="176" y="148" width="34" height="34" rx="9" fill="#0f2750"/>
+  <g stroke="#5BE7E1" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M186 166 l7 -7 l7 7"/>
+    <path d="M188.5 164.5 v8 h9 v-8"/>
+  </g>
+  <rect x="220" y="152" width="42" height="6" rx="3" fill="#2c4a86"/>
+  <rect x="220" y="165" width="32" height="5" rx="2.5" fill="#223a66"/>
+  <rect x="220" y="176" width="38" height="5" rx="2.5" fill="#223a66"/>
+
+  <rect x="166" y="202" width="51" height="34" rx="8" fill="#122146"/>
+  <rect x="223" y="202" width="51" height="34" rx="8" fill="#122146"/>
+  <g fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="178" y="209" width="6" height="11" rx="3" stroke="#5BE7E1"/>
+    <circle cx="181" cy="223" r="3.2" fill="#5BE7E1"/>
+    <path d="M249 209 a6 6 0 1 1 -0.1 0" stroke="#7EB6FF"/>
+  </g>
+  <rect x="191" y="214" width="20" height="3" rx="1.5" fill="#33518a"/>
+  <rect x="248" y="226" width="20" height="3" rx="1.5" fill="#33518a"/>
+
+  <rect x="166" y="244" width="51" height="40" rx="9" fill="#3D7BFF"/>
+  <rect x="223" y="244" width="51" height="40" rx="9" fill="#122146"/>
+  <g fill="none" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="191" cy="260" r="6.5" stroke="#ffffff"/><line x1="187" y1="271" x2="195" y2="271" stroke="#ffffff"/>
+    <circle cx="248" cy="260" r="6.5" stroke="#5a6c92"/><line x1="244" y1="271" x2="252" y2="271" stroke="#5a6c92"/>
+  </g>
+
+  <rect x="166" y="292" width="108" height="24" rx="7" fill="#122146"/>
+  <circle cx="178" cy="304" r="5" fill="none" stroke="#7EB6FF" stroke-width="1.6"/>
+  <rect x="190" y="302" width="62" height="4" rx="2" fill="#33518a"/>
+
+  <g fill="#3a527f"><circle cx="194" cy="360" r="3.4"/><circle cx="220" cy="360" r="3.4"/><circle cx="246" cy="360" r="3.4"/></g>
+
+  <rect x="30" y="70" width="60" height="60" rx="16" fill="#101d40" stroke="#2c4a86" stroke-width="1.5"/>
+  <g fill="none" stroke="#5BE7E1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="60" cy="95" r="11"/><line x1="55" y1="109" x2="65" y2="109"/><line x1="56.5" y1="113" x2="63.5" y2="113"/>
+  </g>
+  <circle cx="80" cy="80" r="3.5" fill="#5BE7E1"/>
+
+  <rect x="350" y="70" width="60" height="60" rx="16" fill="#101d40" stroke="#2c4a86" stroke-width="1.5"/>
+  <g fill="none" stroke="#7EB6FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M380 83 l13 5 v7 c0 9 -6 13 -13 15.5 c-7 -2.5 -13 -6.5 -13 -15.5 v-7 z"/>
+    <path d="M374 99 l4.5 4.5 l8 -9"/>
+  </g>
+  <circle cx="400" cy="80" r="3.5" fill="#5BE7E1"/>
+
+  <rect x="30" y="350" width="60" height="60" rx="16" fill="#101d40" stroke="#2c4a86" stroke-width="1.5"/>
+  <g fill="none" stroke="#5BE7E1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="60" cy="380" r="13"/><path d="M60 372 v8 l5 3"/>
+  </g>
+  <circle cx="80" cy="360" r="3.5" fill="#5BE7E1"/>
+
+  <rect x="350" y="350" width="60" height="60" rx="16" fill="#101d40" stroke="#2c4a86" stroke-width="1.5"/>
+  <g fill="none" stroke="#7EB6FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="366" y="370" width="20" height="17" rx="3.5"/><path d="M388 374 l9 -4 v15 l-9 -4"/>
+  </g>
+  <circle cx="400" cy="360" r="3.5" fill="#5BE7E1"/>
+</svg>
